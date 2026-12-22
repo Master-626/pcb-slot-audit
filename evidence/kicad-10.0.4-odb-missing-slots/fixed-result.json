@@ -1,0 +1,127 @@
+{
+  "status": "match",
+  "tolerance_mm": 0.005,
+  "ipc_slots": 4,
+  "odb_slots": 4,
+  "sha256": {
+    "ipc": "474e028a6232591aefe2fc60aed0a4fe1284793a942f4fd1ef8fb7dac5e73363",
+    "odb": "f067a5228e90a6550e84475f1b5f63d6b6961f0a7d5fc94b2810d05161a78ac7"
+  },
+  "matched": [
+    {
+      "expected": {
+        "plating": "PLATED",
+        "a_mm": [
+          35.68,
+          -37.445
+        ],
+        "b_mm": [
+          35.68,
+          -36.345000000000006
+        ],
+        "width_mm": 0.6,
+        "source": "IPC SLOT1"
+      },
+      "odb": {
+        "plating": "PLATED",
+        "a_mm": [
+          35.68,
+          -37.445
+        ],
+        "b_mm": [
+          35.68,
+          -36.345000000000006
+        ],
+        "width_mm": 0.6,
+        "source": "steps/pcb/layers/drill_plated_f.cu-b.cu/features:24"
+      }
+    },
+    {
+      "expected": {
+        "plating": "PLATED",
+        "a_mm": [
+          35.68,
+          -41.475
+        ],
+        "b_mm": [
+          35.68,
+          -40.675000000000004
+        ],
+        "width_mm": 0.6,
+        "source": "IPC SLOT2"
+      },
+      "odb": {
+        "plating": "PLATED",
+        "a_mm": [
+          35.68,
+          -41.475
+        ],
+        "b_mm": [
+          35.68,
+          -40.675000000000004
+        ],
+        "width_mm": 0.6,
+        "source": "steps/pcb/layers/drill_plated_f.cu-b.cu/features:25"
+      }
+    },
+    {
+      "expected": {
+        "plating": "PLATED",
+        "a_mm": [
+          44.32,
+          -37.445
+        ],
+        "b_mm": [
+          44.32,
+          -36.345000000000006
+        ],
+        "width_mm": 0.6,
+        "source": "IPC SLOT3"
+      },
+      "odb": {
+        "plating": "PLATED",
+        "a_mm": [
+          44.32,
+          -37.445
+        ],
+        "b_mm": [
+          44.32,
+          -36.345000000000006
+        ],
+        "width_mm": 0.6,
+        "source": "steps/pcb/layers/drill_plated_f.cu-b.cu/features:26"
+      }
+    },
+    {
+      "expected": {
+        "plating": "PLATED",
+        "a_mm": [
+          44.32,
+          -41.475
+        ],
+        "b_mm": [
+          44.32,
+          -40.675000000000004
+        ],
+        "width_mm": 0.6,
+        "source": "IPC SLOT4"
+      },
+      "odb": {
+        "plating": "PLATED",
+        "a_mm": [
+          44.32,
+          -41.475
+        ],
+        "b_mm": [
+          44.32,
+          -40.675000000000004
+        ],
+        "width_mm": 0.6,
+        "source": "steps/pcb/layers/drill_plated_f.cu-b.cu/features:27"
+      }
+    }
+  ],
+  "missing": [],
+  "ambiguous": [],
+  "unexpected": []
+}

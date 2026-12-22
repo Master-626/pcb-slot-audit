@@ -1,0 +1,772 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IPC-2581 revision="C" xmlns="http://webstds.ipc.org/2581" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://webstds.ipc.org/2581 http://webstds.ipc.org/2581/IPC-2581C.xsd">
+  <Content roleRef="Owner">
+    <FunctionMode mode="ASSEMBLY"/>
+    <StepRef name="slot-demo"/>
+    <LayerRef name="F.Silkscreen"/>
+    <LayerRef name="F.Mask"/>
+    <LayerRef name="F.Cu"/>
+    <LayerRef name="DIELECTRIC_1"/>
+    <LayerRef name="B.Cu"/>
+    <LayerRef name="B.Mask"/>
+    <LayerRef name="B.Silkscreen"/>
+    <BomRef name="slot-demo_1"/>
+    <AvlRef name="Primary_Vendor_List"/>
+    <DictionaryColor/>
+    <DictionaryLineDesc units="MILLIMETER">
+      <EntryLineDesc id="LINE_1">
+        <LineDesc lineWidth="0.0" lineEnd="ROUND"/>
+      </EntryLineDesc>
+      <EntryLineDesc id="LINE_2">
+        <LineDesc lineWidth="0.150" lineEnd="ROUND"/>
+      </EntryLineDesc>
+    </DictionaryLineDesc>
+    <DictionaryFillDesc units="MILLIMETER"/>
+    <DictionaryStandard units="MILLIMETER">
+      <EntryStandard id="OVAL_1">
+        <Oval width="2.80" height="1.50"/>
+      </EntryStandard>
+      <EntryStandard id="OVAL_2">
+        <Oval width="2.70" height="1.50"/>
+      </EntryStandard>
+      <EntryStandard id="CIRCLE_3">
+        <Circle diameter="1.80"/>
+      </EntryStandard>
+      <EntryStandard id="OVAL_4">
+        <Oval width="2.20" height="0.80"/>
+      </EntryStandard>
+    </DictionaryStandard>
+    <DictionaryUser units="MILLIMETER">
+      <EntryUser id="UCIRCLE_1">
+        <UserSpecial>
+          <Circle diameter="1.802776">
+            <LineDesc lineWidth="0.10" lineEnd="ROUND"/>
+            <FillDesc fillProperty="HOLLOW"/>
+          </Circle>
+        </UserSpecial>
+      </EntryUser>
+      <EntryUser id="UCIRCLE_2">
+        <UserSpecial>
+          <Circle diameter="2.024846">
+            <LineDesc lineWidth="0.10" lineEnd="ROUND"/>
+            <FillDesc fillProperty="HOLLOW"/>
+          </Circle>
+        </UserSpecial>
+      </EntryUser>
+      <EntryUser id="UCIRCLE_3">
+        <UserSpecial>
+          <Circle diameter="1.272792">
+            <LineDesc lineWidth="0.10" lineEnd="ROUND"/>
+            <FillDesc fillProperty="HOLLOW"/>
+          </Circle>
+        </UserSpecial>
+      </EntryUser>
+      <EntryUser id="UCIRCLE_4">
+        <UserSpecial>
+          <Circle diameter="2.340940">
+            <LineDesc lineWidth="0.10" lineEnd="ROUND"/>
+            <FillDesc fillProperty="HOLLOW"/>
+          </Circle>
+        </UserSpecial>
+      </EntryUser>
+      <EntryUser id="URECT_5">
+        <UserSpecial>
+          <RectRound upperRight="false" upperLeft="false" lowerRight="false" lowerLeft="false" width="25.0" height="18.0" radius="0.0">
+            <LineDesc lineWidth="0.050" lineEnd="ROUND"/>
+            <FillDesc fillProperty="HOLLOW"/>
+          </RectRound>
+        </UserSpecial>
+      </EntryUser>
+    </DictionaryUser>
+  </Content>
+  <LogisticHeader>
+    <Role id="Owner" roleFunction="SENDER"/>
+    <Enterprise id="UNKNOWN" code="NONE"/>
+    <Person name="UNKNOWN" enterpriseRef="UNKNOWN" roleRef="Owner"/>
+  </LogisticHeader>
+  <HistoryRecord number="1" origination="2026-12-12T19:15:10" software="KiCad EDA" lastChange="2026-12-12T19:15:10">
+    <FileRevision fileRevisionId="1" comment="NO COMMENT" label="NO LABEL">
+      <SoftwarePackage name="KiCad" revision="10.0.8" vendor="KiCad EDA">
+        <Certification certificationStatus="SELFTEST"/>
+      </SoftwarePackage>
+    </FileRevision>
+  </HistoryRecord>
+  <Bom name="slot-demo_1">
+    <BomHeader revision="1.0" assembly="slot-demo_2">
+      <StepRef name="slot-demo"/>
+    </BomHeader>
+    <BomItem OEMDesignNumberRef="_Example_Slots_Test slot positions" quantity="1" pinCount="4" category="ELECTRICAL">
+      <RefDes name="J1" packageRef="Example_Slots" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL">
+        <Textual definitionSource="KICAD" textualCharacteristicName="Value" textualCharacteristicValue="Test slot positions"/>
+      </Characteristics>
+    </BomItem>
+  </Bom>
+  <Ecad name="Design">
+    <CadHeader units="MILLIMETER">
+      <Spec name="F.Silkscreen_1">
+        <General type="MATERIAL">
+          <Property text="Top Silk Screen"/>
+          <Property text="Color : Not specified"/>
+          <Property text="Type : Top Silk Screen"/>
+        </General>
+      </Spec>
+      <Spec name="F.Mask_1">
+        <General type="MATERIAL">
+          <Property text="SOLDERMASK"/>
+          <Property text="Color : Not specified"/>
+          <Property text="Type : Top Solder Mask"/>
+        </General>
+        <Dielectric type="DIELECTRIC_CONSTANT">
+          <Property value="3.30"/>
+        </Dielectric>
+      </Spec>
+      <Spec name="F.Cu_1">
+        <General type="MATERIAL">
+          <Property text="COPPER"/>
+        </General>
+        <Conductor type="CONDUCTIVITY">
+          <Property unit="SIEMENS/M" value="5.959E7"/>
+        </Conductor>
+      </Spec>
+      <Spec name="DIELECTRIC_1_1">
+        <General type="MATERIAL">
+          <Property text="FR4"/>
+          <Property text="Type : core"/>
+        </General>
+        <Dielectric type="DIELECTRIC_CONSTANT">
+          <Property value="4.50"/>
+        </Dielectric>
+        <Dielectric type="LOSS_TANGENT">
+          <Property value="0.020"/>
+        </Dielectric>
+      </Spec>
+      <Spec name="B.Cu_1">
+        <General type="MATERIAL">
+          <Property text="COPPER"/>
+        </General>
+        <Conductor type="CONDUCTIVITY">
+          <Property unit="SIEMENS/M" value="5.959E7"/>
+        </Conductor>
+      </Spec>
+      <Spec name="B.Mask_1">
+        <General type="MATERIAL">
+          <Property text="SOLDERMASK"/>
+          <Property text="Color : Not specified"/>
+          <Property text="Type : Bottom Solder Mask"/>
+        </General>
+        <Dielectric type="DIELECTRIC_CONSTANT">
+          <Property value="3.30"/>
+        </Dielectric>
+      </Spec>
+      <Spec name="B.Silkscreen_1">
+        <General type="MATERIAL">
+          <Property text="Bottom Silk Screen"/>
+          <Property text="Color : Not specified"/>
+          <Property text="Type : Bottom Silk Screen"/>
+        </General>
+      </Spec>
+    </CadHeader>
+    <CadData>
+      <Layer name="F.Silkscreen" layerFunction="SILKSCREEN" polarity="POSITIVE" side="TOP"/>
+      <Layer name="F.Mask" layerFunction="SOLDERMASK" polarity="POSITIVE" side="TOP"/>
+      <Layer name="F.Cu" layerFunction="CONDUCTOR" polarity="POSITIVE" side="TOP"/>
+      <Layer name="DIELECTRIC_1" layerFunction="DIELCORE" polarity="POSITIVE" side="INTERNAL"/>
+      <Layer name="B.Cu" layerFunction="CONDUCTOR" polarity="POSITIVE" side="BOTTOM"/>
+      <Layer name="B.Mask" layerFunction="SOLDERMASK" polarity="POSITIVE" side="BOTTOM"/>
+      <Layer name="B.Silkscreen" layerFunction="SILKSCREEN" polarity="POSITIVE" side="BOTTOM"/>
+      <Layer name="Edge.Cuts" layerFunction="BOARD_OUTLINE" polarity="POSITIVE" side="ALL"/>
+      <Layer name="Margin" layerFunction="DOCUMENT" polarity="POSITIVE" side="NONE"/>
+      <Layer name="B.Courtyard" layerFunction="COURTYARD" polarity="POSITIVE" side="BOTTOM"/>
+      <Layer name="F.Courtyard" layerFunction="COURTYARD" polarity="POSITIVE" side="TOP"/>
+      <Layer name="F.Cu_B.Cu" layerFunction="DRILL" polarity="POSITIVE" side="ALL">
+        <Span fromLayer="F.Cu" toLayer="B.Cu"/>
+      </Layer>
+      <Layer name="F.Cu_B.Cu_1" layerFunction="ROUT" polarity="POSITIVE" side="ALL">
+        <Span fromLayer="F.Cu" toLayer="B.Cu"/>
+      </Layer>
+      <Stackup name="Primary_Stackup" overallThickness="1.60" tolPlus="0.0" tolMinus="0.0" whereMeasured="MASK" stackupStatus="PROPOSED">
+        <StackupGroup name="Primary_Stackup_Group" thickness="1.60" tolPlus="0.0" tolMinus="0.0">
+          <StackupLayer layerOrGroupRef="F.Silkscreen" thickness="0.0" tolPlus="0.0" tolMinus="0.0" sequence="0">
+            <SpecRef id="F.Silkscreen_1"/>
+          </StackupLayer>
+          <StackupLayer layerOrGroupRef="F.Mask" thickness="0.010" tolPlus="0.0" tolMinus="0.0" sequence="1">
+            <SpecRef id="F.Mask_1"/>
+          </StackupLayer>
+          <StackupLayer layerOrGroupRef="F.Cu" thickness="0.0350" tolPlus="0.0" tolMinus="0.0" sequence="2">
+            <SpecRef id="F.Cu_1"/>
+          </StackupLayer>
+          <StackupLayer layerOrGroupRef="DIELECTRIC_1" thickness="1.510" tolPlus="0.0" tolMinus="0.0" sequence="3">
+            <SpecRef id="DIELECTRIC_1_1"/>
+          </StackupLayer>
+          <StackupLayer layerOrGroupRef="B.Cu" thickness="0.0350" tolPlus="0.0" tolMinus="0.0" sequence="4">
+            <SpecRef id="B.Cu_1"/>
+          </StackupLayer>
+          <StackupLayer layerOrGroupRef="B.Mask" thickness="0.010" tolPlus="0.0" tolMinus="0.0" sequence="5">
+            <SpecRef id="B.Mask_1"/>
+          </StackupLayer>
+          <StackupLayer layerOrGroupRef="B.Silkscreen" thickness="0.0" tolPlus="0.0" tolMinus="0.0" sequence="6">
+            <SpecRef id="B.Silkscreen_1"/>
+          </StackupLayer>
+        </StackupGroup>
+      </Stackup>
+      <Step name="slot-demo" type="BOARD">
+        <NonstandardAttribute name="FOOTPRINT_COUNT" type="INTEGER" value="1"/>
+        <PadStackDef name="PADSTACK_4">
+          <PadstackPadDef layerRef="F.Cu" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_4"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="F.Mask" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_4"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="B.Cu" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_4"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="B.Mask" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_4"/>
+          </PadstackPadDef>
+        </PadStackDef>
+        <PadStackDef name="PADSTACK_3">
+          <PadstackHoleDef name="PTH900000_900000" diameter="0.90" platingStatus="PLATED" plusTol="0.0" minusTol="0.0" x="0.0" y="0.0"/>
+          <PadstackPadDef layerRef="F.Cu" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_3"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="F.Mask" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_3"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="B.Cu" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_3"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="B.Mask" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_3"/>
+          </PadstackPadDef>
+        </PadStackDef>
+        <PadStackDef name="PADSTACK_2">
+          <PadstackPadDef layerRef="F.Cu" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_2"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="F.Mask" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_2"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="B.Cu" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_2"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="B.Mask" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_2"/>
+          </PadstackPadDef>
+        </PadStackDef>
+        <PadStackDef name="PADSTACK_1">
+          <PadstackPadDef layerRef="F.Cu" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_1"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="F.Mask" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_1"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="B.Cu" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_1"/>
+          </PadstackPadDef>
+          <PadstackPadDef layerRef="B.Mask" padUse="REGULAR">
+            <Location x="0.0" y="0.0"/>
+            <UserPrimitiveRef id="UCIRCLE_1"/>
+          </PadstackPadDef>
+        </PadStackDef>
+        <Datum x="0.0" y="0.0"/>
+        <Profile>
+          <Polygon>
+            <PolyBegin x="33.0" y="-27.0"/>
+            <PolyStepSegment x="8.0" y="-27.0"/>
+            <PolyStepSegment x="8.0" y="-9.0"/>
+            <PolyStepSegment x="33.0" y="-9.0"/>
+            <PolyStepSegment x="33.0" y="-27.0"/>
+          </Polygon>
+        </Profile>
+        <Package name="Example_Slots_1" type="OTHER" pinOne="1" pinOneOrientation="UPPER_LEFT">
+          <Outline>
+            <Polygon>
+              <PolyBegin x="-1.40" y="0.149184"/>
+              <PolyStepSegment x="-1.285819" y="0.424841"/>
+              <PolyStepSegment x="-1.074841" y="0.635819"/>
+              <PolyStepSegment x="-0.799184" y="0.750"/>
+              <PolyStepSegment x="0.799184" y="0.750"/>
+              <PolyStepSegment x="7.857830" y="-2.014167"/>
+              <PolyStepSegment x="13.226582" y="-4.960897"/>
+              <PolyStepSegment x="13.339103" y="-5.073418"/>
+              <PolyStepSegment x="13.40" y="-5.220435"/>
+              <PolyStepSegment x="13.40" y="-6.779565"/>
+              <PolyStepSegment x="13.339103" y="-6.926582"/>
+              <PolyStepSegment x="13.226582" y="-7.039103"/>
+              <PolyStepSegment x="13.079565" y="-7.10"/>
+              <PolyStepSegment x="7.179021" y="-8.90"/>
+              <PolyStepSegment x="6.820979" y="-8.90"/>
+              <PolyStepSegment x="6.490191" y="-8.762983"/>
+              <PolyStepSegment x="6.237017" y="-8.509809"/>
+              <PolyStepSegment x="-1.285819" y="-0.424841"/>
+              <PolyStepSegment x="-1.40" y="-0.149184"/>
+              <PolyStepSegment x="-1.40" y="0.149184"/>
+            </Polygon>
+            <LineDescRef id="LINE_1"/>
+          </Outline>
+          <PickupPoint x="0.0" y="0.0"/>
+          <Pin number="1" electricalType="ELECTRICAL" type="THRU">
+            <Location x="0.0" y="0.0"/>
+            <StandardPrimitiveRef id="OVAL_1"/>
+          </Pin>
+          <Pin number="2" electricalType="ELECTRICAL" type="THRU">
+            <Xform rotation="30.0"/>
+            <Location x="7.0" y="-3.0"/>
+            <StandardPrimitiveRef id="OVAL_2"/>
+          </Pin>
+          <Pin number="3" electricalType="ELECTRICAL" type="THRU">
+            <Location x="7.0" y="-8.0"/>
+            <StandardPrimitiveRef id="CIRCLE_3"/>
+          </Pin>
+          <Pin number="NPTH3" electricalType="MECHANICAL" type="THRU">
+            <Xform rotation="90.0"/>
+            <Location x="13.0" y="-6.0"/>
+            <StandardPrimitiveRef id="OVAL_4"/>
+          </Pin>
+        </Package>
+        <Component refDes="J1" packageRef="Example_Slots_1" part="_Example_Slots_Test slot positions" layerRef="F.Cu" mountType="THMT">
+          <Location x="14.0" y="-14.0"/>
+        </Component>
+        <LayerFeature layerRef="F.Cu">
+          <Set>
+            <Pad padstackDefRef="PADSTACK_1">
+              <Location x="14.0" y="-14.0"/>
+              <StandardPrimitiveRef id="OVAL_1"/>
+              <PinRef componentRef="J1" pin="1"/>
+            </Pad>
+            <Pad padstackDefRef="PADSTACK_2">
+              <Xform rotation="30.0"/>
+              <Location x="21.0" y="-17.0"/>
+              <StandardPrimitiveRef id="OVAL_2"/>
+              <PinRef componentRef="J1" pin="2"/>
+            </Pad>
+            <Pad padstackDefRef="PADSTACK_3">
+              <Location x="21.0" y="-22.0"/>
+              <StandardPrimitiveRef id="CIRCLE_3"/>
+              <PinRef componentRef="J1" pin="3"/>
+            </Pad>
+          </Set>
+        </LayerFeature>
+        <LayerFeature layerRef="F.Mask">
+          <Set>
+            <Pad padstackDefRef="PADSTACK_1">
+              <Location x="14.0" y="-14.0"/>
+              <StandardPrimitiveRef id="OVAL_1"/>
+              <PinRef componentRef="J1" pin="1"/>
+            </Pad>
+            <Pad padstackDefRef="PADSTACK_2">
+              <Xform rotation="30.0"/>
+              <Location x="21.0" y="-17.0"/>
+              <StandardPrimitiveRef id="OVAL_2"/>
+              <PinRef componentRef="J1" pin="2"/>
+            </Pad>
+            <Pad padstackDefRef="PADSTACK_3">
+              <Location x="21.0" y="-22.0"/>
+              <StandardPrimitiveRef id="CIRCLE_3"/>
+              <PinRef componentRef="J1" pin="3"/>
+            </Pad>
+            <Pad padstackDefRef="PADSTACK_4">
+              <Xform rotation="90.0"/>
+              <Location x="27.0" y="-20.0"/>
+              <StandardPrimitiveRef id="OVAL_4"/>
+              <PinRef componentRef="J1" pin="NPTH3"/>
+            </Pad>
+          </Set>
+        </LayerFeature>
+        <LayerFeature layerRef="B.Cu">
+          <Set>
+            <Pad padstackDefRef="PADSTACK_1">
+              <Location x="14.0" y="-14.0"/>
+              <StandardPrimitiveRef id="OVAL_1"/>
+              <PinRef componentRef="J1" pin="1"/>
+            </Pad>
+            <Pad padstackDefRef="PADSTACK_2">
+              <Xform rotation="30.0"/>
+              <Location x="21.0" y="-17.0"/>
+              <StandardPrimitiveRef id="OVAL_2"/>
+              <PinRef componentRef="J1" pin="2"/>
+            </Pad>
+            <Pad padstackDefRef="PADSTACK_3">
+              <Location x="21.0" y="-22.0"/>
+              <StandardPrimitiveRef id="CIRCLE_3"/>
+              <PinRef componentRef="J1" pin="3"/>
+            </Pad>
+          </Set>
+        </LayerFeature>
+        <LayerFeature layerRef="B.Mask">
+          <Set>
+            <Pad padstackDefRef="PADSTACK_1">
+              <Location x="14.0" y="-14.0"/>
+              <StandardPrimitiveRef id="OVAL_1"/>
+              <PinRef componentRef="J1" pin="1"/>
+            </Pad>
+            <Pad padstackDefRef="PADSTACK_2">
+              <Xform rotation="30.0"/>
+              <Location x="21.0" y="-17.0"/>
+              <StandardPrimitiveRef id="OVAL_2"/>
+              <PinRef componentRef="J1" pin="2"/>
+            </Pad>
+            <Pad padstackDefRef="PADSTACK_3">
+              <Location x="21.0" y="-22.0"/>
+              <StandardPrimitiveRef id="CIRCLE_3"/>
+              <PinRef componentRef="J1" pin="3"/>
+            </Pad>
+            <Pad padstackDefRef="PADSTACK_4">
+              <Xform rotation="90.0"/>
+              <Location x="27.0" y="-20.0"/>
+              <StandardPrimitiveRef id="OVAL_4"/>
+              <PinRef componentRef="J1" pin="NPTH3"/>
+            </Pad>
+          </Set>
+        </LayerFeature>
+        <LayerFeature layerRef="F.Silkscreen">
+          <Set geometryUsage="TEXT" componentRef="J1">
+            <NonstandardAttribute name="TEXT" value="J1" type="STRING"/>
+            <Features>
+              <Location x="0.0" y="0.0"/>
+              <UserSpecial>
+                <Polyline>
+                  <PolyBegin x="13.666666" y="-10.454819"/>
+                  <PolyStepSegment x="13.666666" y="-11.169104"/>
+                  <PolyStepSegment x="13.619047" y="-11.311961"/>
+                  <PolyStepSegment x="13.523809" y="-11.40720"/>
+                  <PolyStepSegment x="13.380952" y="-11.454819"/>
+                  <PolyStepSegment x="13.285714" y="-11.454819"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Line startX="14.666666" startY="-11.454819" endX="14.095238" endY="-11.454819">
+                  <LineDescRef id="LINE_2"/>
+                </Line>
+                <Polyline>
+                  <PolyBegin x="14.380952" y="-11.454819"/>
+                  <PolyStepSegment x="14.380952" y="-10.454819"/>
+                  <PolyStepSegment x="14.285714" y="-10.597676"/>
+                  <PolyStepSegment x="14.190476" y="-10.692914"/>
+                  <PolyStepSegment x="14.095238" y="-10.740533"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+              </UserSpecial>
+            </Features>
+          </Set>
+          <Set geometryUsage="TEXT" componentRef="J1">
+            <NonstandardAttribute name="TEXT" value="Test slot positions" type="STRING"/>
+            <Features>
+              <Location x="0.0" y="0.0"/>
+              <UserSpecial>
+                <Line startX="7.047618" startY="-17.454819" endX="7.619046" endY="-17.454819">
+                  <LineDescRef id="LINE_2"/>
+                </Line>
+                <Line startX="7.333332" startY="-18.454819" endX="7.333332" endY="-17.454819">
+                  <LineDescRef id="LINE_2"/>
+                </Line>
+                <Polyline>
+                  <PolyBegin x="8.333332" y="-18.40720"/>
+                  <PolyStepSegment x="8.238094" y="-18.454819"/>
+                  <PolyStepSegment x="8.047618" y="-18.454819"/>
+                  <PolyStepSegment x="7.952380" y="-18.40720"/>
+                  <PolyStepSegment x="7.904761" y="-18.311961"/>
+                  <PolyStepSegment x="7.904761" y="-17.931009"/>
+                  <PolyStepSegment x="7.952380" y="-17.835771"/>
+                  <PolyStepSegment x="8.047618" y="-17.788152"/>
+                  <PolyStepSegment x="8.238094" y="-17.788152"/>
+                  <PolyStepSegment x="8.333332" y="-17.835771"/>
+                  <PolyStepSegment x="8.380951" y="-17.931009"/>
+                  <PolyStepSegment x="8.380951" y="-18.026247"/>
+                  <PolyStepSegment x="7.904761" y="-18.121485"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Polyline>
+                  <PolyBegin x="8.761904" y="-18.40720"/>
+                  <PolyStepSegment x="8.857142" y="-18.454819"/>
+                  <PolyStepSegment x="9.047618" y="-18.454819"/>
+                  <PolyStepSegment x="9.142856" y="-18.40720"/>
+                  <PolyStepSegment x="9.190475" y="-18.311961"/>
+                  <PolyStepSegment x="9.190475" y="-18.264342"/>
+                  <PolyStepSegment x="9.142856" y="-18.169104"/>
+                  <PolyStepSegment x="9.047618" y="-18.121485"/>
+                  <PolyStepSegment x="8.904761" y="-18.121485"/>
+                  <PolyStepSegment x="8.809523" y="-18.073866"/>
+                  <PolyStepSegment x="8.761904" y="-17.978628"/>
+                  <PolyStepSegment x="8.761904" y="-17.931009"/>
+                  <PolyStepSegment x="8.809523" y="-17.835771"/>
+                  <PolyStepSegment x="8.904761" y="-17.788152"/>
+                  <PolyStepSegment x="9.047618" y="-17.788152"/>
+                  <PolyStepSegment x="9.142856" y="-17.835771"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Line startX="9.476190" startY="-17.788152" endX="9.857142" endY="-17.788152">
+                  <LineDescRef id="LINE_2"/>
+                </Line>
+                <Polyline>
+                  <PolyBegin x="9.619047" y="-17.454819"/>
+                  <PolyStepSegment x="9.619047" y="-18.311961"/>
+                  <PolyStepSegment x="9.666666" y="-18.40720"/>
+                  <PolyStepSegment x="9.761904" y="-18.454819"/>
+                  <PolyStepSegment x="9.857142" y="-18.454819"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Polyline>
+                  <PolyBegin x="10.904762" y="-18.40720"/>
+                  <PolyStepSegment x="11.0" y="-18.454819"/>
+                  <PolyStepSegment x="11.190476" y="-18.454819"/>
+                  <PolyStepSegment x="11.285714" y="-18.40720"/>
+                  <PolyStepSegment x="11.333333" y="-18.311961"/>
+                  <PolyStepSegment x="11.333333" y="-18.264342"/>
+                  <PolyStepSegment x="11.285714" y="-18.169104"/>
+                  <PolyStepSegment x="11.190476" y="-18.121485"/>
+                  <PolyStepSegment x="11.047619" y="-18.121485"/>
+                  <PolyStepSegment x="10.952381" y="-18.073866"/>
+                  <PolyStepSegment x="10.904762" y="-17.978628"/>
+                  <PolyStepSegment x="10.904762" y="-17.931009"/>
+                  <PolyStepSegment x="10.952381" y="-17.835771"/>
+                  <PolyStepSegment x="11.047619" y="-17.788152"/>
+                  <PolyStepSegment x="11.190476" y="-17.788152"/>
+                  <PolyStepSegment x="11.285714" y="-17.835771"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Polyline>
+                  <PolyBegin x="11.904762" y="-18.454819"/>
+                  <PolyStepSegment x="11.809524" y="-18.40720"/>
+                  <PolyStepSegment x="11.761905" y="-18.311961"/>
+                  <PolyStepSegment x="11.761905" y="-17.454819"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Polyline>
+                  <PolyBegin x="12.428572" y="-18.454819"/>
+                  <PolyStepSegment x="12.333334" y="-18.40720"/>
+                  <PolyStepSegment x="12.285715" y="-18.359580"/>
+                  <PolyStepSegment x="12.238096" y="-18.264342"/>
+                  <PolyStepSegment x="12.238096" y="-17.978628"/>
+                  <PolyStepSegment x="12.285715" y="-17.883390"/>
+                  <PolyStepSegment x="12.333334" y="-17.835771"/>
+                  <PolyStepSegment x="12.428572" y="-17.788152"/>
+                  <PolyStepSegment x="12.571429" y="-17.788152"/>
+                  <PolyStepSegment x="12.666667" y="-17.835771"/>
+                  <PolyStepSegment x="12.714286" y="-17.883390"/>
+                  <PolyStepSegment x="12.761905" y="-17.978628"/>
+                  <PolyStepSegment x="12.761905" y="-18.264342"/>
+                  <PolyStepSegment x="12.714286" y="-18.359580"/>
+                  <PolyStepSegment x="12.666667" y="-18.40720"/>
+                  <PolyStepSegment x="12.571429" y="-18.454819"/>
+                  <PolyStepSegment x="12.428572" y="-18.454819"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Line startX="13.047620" startY="-17.788152" endX="13.428572" endY="-17.788152">
+                  <LineDescRef id="LINE_2"/>
+                </Line>
+                <Polyline>
+                  <PolyBegin x="13.190477" y="-17.454819"/>
+                  <PolyStepSegment x="13.190477" y="-18.311961"/>
+                  <PolyStepSegment x="13.238096" y="-18.40720"/>
+                  <PolyStepSegment x="13.333334" y="-18.454819"/>
+                  <PolyStepSegment x="13.428572" y="-18.454819"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Line startX="14.523811" startY="-17.788152" endX="14.523811" endY="-18.788152">
+                  <LineDescRef id="LINE_2"/>
+                </Line>
+                <Polyline>
+                  <PolyBegin x="14.523811" y="-17.835771"/>
+                  <PolyStepSegment x="14.619049" y="-17.788152"/>
+                  <PolyStepSegment x="14.809525" y="-17.788152"/>
+                  <PolyStepSegment x="14.904763" y="-17.835771"/>
+                  <PolyStepSegment x="14.952382" y="-17.883390"/>
+                  <PolyStepSegment x="15.000001" y="-17.978628"/>
+                  <PolyStepSegment x="15.000001" y="-18.264342"/>
+                  <PolyStepSegment x="14.952382" y="-18.359580"/>
+                  <PolyStepSegment x="14.904763" y="-18.40720"/>
+                  <PolyStepSegment x="14.809525" y="-18.454819"/>
+                  <PolyStepSegment x="14.619049" y="-18.454819"/>
+                  <PolyStepSegment x="14.523811" y="-18.40720"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Polyline>
+                  <PolyBegin x="15.571430" y="-18.454819"/>
+                  <PolyStepSegment x="15.476192" y="-18.40720"/>
+                  <PolyStepSegment x="15.428573" y="-18.359580"/>
+                  <PolyStepSegment x="15.380954" y="-18.264342"/>
+                  <PolyStepSegment x="15.380954" y="-17.978628"/>
+                  <PolyStepSegment x="15.428573" y="-17.883390"/>
+                  <PolyStepSegment x="15.476192" y="-17.835771"/>
+                  <PolyStepSegment x="15.571430" y="-17.788152"/>
+                  <PolyStepSegment x="15.714287" y="-17.788152"/>
+                  <PolyStepSegment x="15.809525" y="-17.835771"/>
+                  <PolyStepSegment x="15.857144" y="-17.883390"/>
+                  <PolyStepSegment x="15.904763" y="-17.978628"/>
+                  <PolyStepSegment x="15.904763" y="-18.264342"/>
+                  <PolyStepSegment x="15.857144" y="-18.359580"/>
+                  <PolyStepSegment x="15.809525" y="-18.40720"/>
+                  <PolyStepSegment x="15.714287" y="-18.454819"/>
+                  <PolyStepSegment x="15.571430" y="-18.454819"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Polyline>
+                  <PolyBegin x="16.285716" y="-18.40720"/>
+                  <PolyStepSegment x="16.380954" y="-18.454819"/>
+                  <PolyStepSegment x="16.571430" y="-18.454819"/>
+                  <PolyStepSegment x="16.666668" y="-18.40720"/>
+                  <PolyStepSegment x="16.714287" y="-18.311961"/>
+                  <PolyStepSegment x="16.714287" y="-18.264342"/>
+                  <PolyStepSegment x="16.666668" y="-18.169104"/>
+                  <PolyStepSegment x="16.571430" y="-18.121485"/>
+                  <PolyStepSegment x="16.428573" y="-18.121485"/>
+                  <PolyStepSegment x="16.333335" y="-18.073866"/>
+                  <PolyStepSegment x="16.285716" y="-17.978628"/>
+                  <PolyStepSegment x="16.285716" y="-17.931009"/>
+                  <PolyStepSegment x="16.333335" y="-17.835771"/>
+                  <PolyStepSegment x="16.428573" y="-17.788152"/>
+                  <PolyStepSegment x="16.571430" y="-17.788152"/>
+                  <PolyStepSegment x="16.666668" y="-17.835771"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Line startX="17.142859" startY="-18.454819" endX="17.142859" endY="-17.788152">
+                  <LineDescRef id="LINE_2"/>
+                </Line>
+                <Polyline>
+                  <PolyBegin x="17.142859" y="-17.454819"/>
+                  <PolyStepSegment x="17.095240" y="-17.502438"/>
+                  <PolyStepSegment x="17.142859" y="-17.550057"/>
+                  <PolyStepSegment x="17.190478" y="-17.502438"/>
+                  <PolyStepSegment x="17.142859" y="-17.454819"/>
+                  <PolyStepSegment x="17.142859" y="-17.550057"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Line startX="17.476192" startY="-17.788152" endX="17.857144" endY="-17.788152">
+                  <LineDescRef id="LINE_2"/>
+                </Line>
+                <Polyline>
+                  <PolyBegin x="17.619049" y="-17.454819"/>
+                  <PolyStepSegment x="17.619049" y="-18.311961"/>
+                  <PolyStepSegment x="17.666668" y="-18.40720"/>
+                  <PolyStepSegment x="17.761906" y="-18.454819"/>
+                  <PolyStepSegment x="17.857144" y="-18.454819"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Line startX="18.190478" startY="-18.454819" endX="18.190478" endY="-17.788152">
+                  <LineDescRef id="LINE_2"/>
+                </Line>
+                <Polyline>
+                  <PolyBegin x="18.190478" y="-17.454819"/>
+                  <PolyStepSegment x="18.142859" y="-17.502438"/>
+                  <PolyStepSegment x="18.190478" y="-17.550057"/>
+                  <PolyStepSegment x="18.238097" y="-17.502438"/>
+                  <PolyStepSegment x="18.190478" y="-17.454819"/>
+                  <PolyStepSegment x="18.190478" y="-17.550057"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Polyline>
+                  <PolyBegin x="18.809525" y="-18.454819"/>
+                  <PolyStepSegment x="18.714287" y="-18.40720"/>
+                  <PolyStepSegment x="18.666668" y="-18.359580"/>
+                  <PolyStepSegment x="18.619049" y="-18.264342"/>
+                  <PolyStepSegment x="18.619049" y="-17.978628"/>
+                  <PolyStepSegment x="18.666668" y="-17.883390"/>
+                  <PolyStepSegment x="18.714287" y="-17.835771"/>
+                  <PolyStepSegment x="18.809525" y="-17.788152"/>
+                  <PolyStepSegment x="18.952382" y="-17.788152"/>
+                  <PolyStepSegment x="19.047620" y="-17.835771"/>
+                  <PolyStepSegment x="19.095239" y="-17.883390"/>
+                  <PolyStepSegment x="19.142858" y="-17.978628"/>
+                  <PolyStepSegment x="19.142858" y="-18.264342"/>
+                  <PolyStepSegment x="19.095239" y="-18.359580"/>
+                  <PolyStepSegment x="19.047620" y="-18.40720"/>
+                  <PolyStepSegment x="18.952382" y="-18.454819"/>
+                  <PolyStepSegment x="18.809525" y="-18.454819"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Line startX="19.571430" startY="-17.788152" endX="19.571430" endY="-18.454819">
+                  <LineDescRef id="LINE_2"/>
+                </Line>
+                <Polyline>
+                  <PolyBegin x="19.571430" y="-17.883390"/>
+                  <PolyStepSegment x="19.619049" y="-17.835771"/>
+                  <PolyStepSegment x="19.714287" y="-17.788152"/>
+                  <PolyStepSegment x="19.857144" y="-17.788152"/>
+                  <PolyStepSegment x="19.952382" y="-17.835771"/>
+                  <PolyStepSegment x="20.000001" y="-17.931009"/>
+                  <PolyStepSegment x="20.000001" y="-18.454819"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+                <Polyline>
+                  <PolyBegin x="20.428573" y="-18.40720"/>
+                  <PolyStepSegment x="20.523811" y="-18.454819"/>
+                  <PolyStepSegment x="20.714287" y="-18.454819"/>
+                  <PolyStepSegment x="20.809525" y="-18.40720"/>
+                  <PolyStepSegment x="20.857144" y="-18.311961"/>
+                  <PolyStepSegment x="20.857144" y="-18.264342"/>
+                  <PolyStepSegment x="20.809525" y="-18.169104"/>
+                  <PolyStepSegment x="20.714287" y="-18.121485"/>
+                  <PolyStepSegment x="20.571430" y="-18.121485"/>
+                  <PolyStepSegment x="20.476192" y="-18.073866"/>
+                  <PolyStepSegment x="20.428573" y="-17.978628"/>
+                  <PolyStepSegment x="20.428573" y="-17.931009"/>
+                  <PolyStepSegment x="20.476192" y="-17.835771"/>
+                  <PolyStepSegment x="20.571430" y="-17.788152"/>
+                  <PolyStepSegment x="20.714287" y="-17.788152"/>
+                  <PolyStepSegment x="20.809525" y="-17.835771"/>
+                  <LineDescRef id="LINE_2"/>
+                </Polyline>
+              </UserSpecial>
+            </Features>
+          </Set>
+        </LayerFeature>
+        <LayerFeature layerRef="Edge.Cuts">
+          <Set>
+            <Features>
+              <Location x="20.50" y="-18.0"/>
+              <UserPrimitiveRef id="URECT_5"/>
+            </Features>
+          </Set>
+        </LayerFeature>
+        <LayerFeature layerRef="F.Cu_B.Cu">
+          <Set geometry="PADSTACK_3">
+            <Hole name="H1" diameter="0.90" platingStatus="PLATED" plusTol="0.0" minusTol="0.0" x="21.0" y="-22.0"/>
+          </Set>
+        </LayerFeature>
+        <LayerFeature layerRef="F.Cu_B.Cu_1">
+          <Set>
+            <SlotCavity name="SLOT1" platingStatus="PLATED" plusTol="0.0" minusTol="0.0">
+              <Location x="14.0" y="-14.0"/>
+              <Oval width="1.70" height="0.60"/>
+            </SlotCavity>
+          </Set>
+          <Set>
+            <SlotCavity name="SLOT2" platingStatus="PLATED" plusTol="0.0" minusTol="0.0">
+              <Location x="21.0" y="-17.0"/>
+              <Xform rotation="30.0"/>
+              <Oval width="1.90" height="0.70"/>
+            </SlotCavity>
+          </Set>
+          <Set>
+            <SlotCavity name="SLOT3" platingStatus="NONPLATED" plusTol="0.0" minusTol="0.0">
+              <Location x="27.0" y="-20.0"/>
+              <Xform rotation="90.0"/>
+              <Oval width="2.20" height="0.80"/>
+            </SlotCavity>
+          </Set>
+        </LayerFeature>
+      </Step>
+    </CadData>
+  </Ecad>
+  <Avl name="Primary_Vendor_List">
+    <AvlHeader title="BOM" source="KiCad" author="OWNER" datetime="2026-12-12T19:15:10" version="1"/>
+    <AvlItem OEMDesignNumber="_Example_Slots_Test slot positions"/>
+  </Avl>
+</IPC-2581>

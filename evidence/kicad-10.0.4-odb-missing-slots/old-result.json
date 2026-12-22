@@ -1,0 +1,67 @@
+{
+  "status": "difference",
+  "tolerance_mm": 0.005,
+  "ipc_slots": 4,
+  "odb_slots": 0,
+  "sha256": {
+    "ipc": "d1bbd037ac794c167af0c1d532c04506d12ecafda2cc201eacee92300b47f2cd",
+    "odb": "6f28f72e0fdc2ce8b057c49e39882aaadb5c57f54857bd7053ccdcc3936b3140"
+  },
+  "matched": [],
+  "missing": [
+    {
+      "plating": "PLATED",
+      "a_mm": [
+        35.68,
+        -37.445
+      ],
+      "b_mm": [
+        35.68,
+        -36.345000000000006
+      ],
+      "width_mm": 0.6,
+      "source": "IPC SLOT1"
+    },
+    {
+      "plating": "PLATED",
+      "a_mm": [
+        35.68,
+        -41.475
+      ],
+      "b_mm": [
+        35.68,
+        -40.675000000000004
+      ],
+      "width_mm": 0.6,
+      "source": "IPC SLOT2"
+    },
+    {
+      "plating": "PLATED",
+      "a_mm": [
+        44.32,
+        -37.445
+      ],
+      "b_mm": [
+        44.32,
+        -36.345000000000006
+      ],
+      "width_mm": 0.6,
+      "source": "IPC SLOT3"
+    },
+    {
+      "plating": "PLATED",
+      "a_mm": [
+        44.32,
+        -41.475
+      ],
+      "b_mm": [
+        44.32,
+        -40.675000000000004
+      ],
+      "width_mm": 0.6,
+      "source": "IPC SLOT4"
+    }
+  ],
+  "ambiguous": [],
+  "unexpected": []
+}
