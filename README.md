@@ -8,6 +8,12 @@
 
 A copper or mask opening is not a drill feature. In [KiCad #24677](https://gitlab.com/kicad/code/kicad/-/work_items/24677), the ODB++ export could keep the copper and mask of a plated slot but drop the slot itself. [KiCad 10.0.5 fixed that exporter bug](https://www.kicad.org/blog/2026/07/KiCad-10.0.5-Release/). This tool is a second check on the archive you are about to hand off; it does not replace updating KiCad or your fabricator's review.
 
+## Demo
+
+![pcb-slot-audit demo](docs/demo.gif)
+
+*30-second visual reconstruction from the saved evidence in this repository, not a live screen recording.*
+
 ## Real reproduction: KiCad #24677
 
 The folder [`evidence/kicad-10.0.4-odb-missing-slots/`](evidence/kicad-10.0.4-odb-missing-slots/) holds unmodified exports of one USB-C test board (KiCad library footprint `USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal`, 4 plated slots) made with three real KiCad CLI releases on Linux. Files are named `old` = 10.0.4, `fixed` = 10.0.5, `current` = 10.0.8.
