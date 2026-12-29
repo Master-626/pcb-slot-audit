@@ -1,0 +1,51 @@
+{
+  "status": "offset",
+  "sha256": {
+    "odb": "620d99969d9b6fe46974d749c939f20fb94b00820fea112364a895b8c65e5798"
+  },
+  "units": "MM",
+  "tolerance_mm": 0.005,
+  "net_points": 1078,
+  "distinct_net_locations": 1078,
+  "via_points": 253,
+  "no_net_points": 9,
+  "copper_centers": 1078,
+  "drill_centers": 526,
+  "matched": 0,
+  "distinct_matches": 0,
+  "matched_by_drill_only": 0,
+  "unmatched": 1078,
+  "offset_mm": [
+    65.151,
+    -148.4122
+  ],
+  "matched_after_offset": 1078,
+  "distinct_matches_after_offset": 1078,
+  "unmatched_after_offset": 0,
+  "unmatched_examples": [
+    {
+      "cadnet_line": 284,
+      "xy_mm": [
+        94.25,
+        44.9732
+      ],
+      "side": "T"
+    },
+    {
+      "cadnet_line": 285,
+      "xy_mm": [
+        95.647,
+        51.8312
+      ],
+      "side": "T"
+    },
+    {
+      "cadnet_line": 286,
+      "xy_mm": [
+        94.361,
+        40.7162
+      ],
+      "side": "T"
+    }
+  ]
+}

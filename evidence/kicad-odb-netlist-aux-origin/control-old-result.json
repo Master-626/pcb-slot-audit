@@ -1,0 +1,26 @@
+{
+  "status": "match",
+  "sha256": {
+    "odb": "6f28f72e0fdc2ce8b057c49e39882aaadb5c57f54857bd7053ccdcc3936b3140"
+  },
+  "units": "MM",
+  "tolerance_mm": 0.005,
+  "net_points": 22,
+  "distinct_net_locations": 18,
+  "via_points": 0,
+  "no_net_points": 22,
+  "copper_centers": 16,
+  "drill_centers": 2,
+  "matched": 22,
+  "distinct_matches": 18,
+  "matched_by_drill_only": 2,
+  "unmatched": 0,
+  "offset_mm": [
+    0.0,
+    0.0
+  ],
+  "matched_after_offset": 22,
+  "distinct_matches_after_offset": 18,
+  "unmatched_after_offset": 0,
+  "unmatched_examples": []
+}

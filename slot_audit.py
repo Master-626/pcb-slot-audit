@@ -259,6 +259,9 @@ def read_odb(data):
         infos = archive.infolist()
         require(len(infos) <= 30_000, "ODB ZIP: too many members")
         for info in infos:
+            # A ZIP64 offset can exceed the range of BytesIO.seek().
+            require(0 <= info.header_offset <= archive.start_dir - zipfile.sizeFileHeader,
+                    "ODB ZIP: invalid local header offset")
             name = info.filename
             pieces = name.rstrip("/").split("/")
             require(all(p and p not in {".", ".."} and ":" not in p and "\\"
@@ -389,7 +392,7 @@ def main(argv=None):
                   "ipc_slots": len(expected), "odb_slots": len(delivered),
                   "sha256": {"ipc": hashlib.sha256(ipc).hexdigest(),
                              "odb": hashlib.sha256(odb).hexdigest()}, **result}
-    except ((InputError, OSError, UnicodeError, ET.ParseError, zipfile.BadZipFile,
+    except ((InputError, OSError, OverflowError, UnicodeError, ET.ParseError, zipfile.BadZipFile,
              NotImplementedError, RuntimeError, EOFError, zlib.error) + LZMA_ERRORS) as exc:
         if args.json:
             print(json.dumps({"status": "invalid", "error": str(exc)}, ensure_ascii=True))
