@@ -3,6 +3,7 @@ from contextlib import redirect_stdout
 from io import BytesIO, StringIO
 import json
 from pathlib import Path
+import struct
 import subprocess
 import sys
 import tempfile
@@ -170,6 +171,24 @@ class SlotAuditTests(unittest.TestCase):
         self.assertEqual(run.returncode, 2, run.stderr)
         self.assertEqual(json.loads(run.stdout)["status"], "invalid")
         self.assertNotIn("Traceback", run.stderr)
+
+    def test_zip64_header_offset_outside_archive_is_invalid(self):
+        name = "matrix/matrix"
+        info = zipfile.ZipInfo(name)
+        info.extra = struct.pack("<HHQ", 1, 8, 1 << 63)
+        data = bytearray(rezip({name: None}, extra={info: features(name)}))
+        # Set the offset just before the central directory name to the ZIP64 sentinel.
+        struct.pack_into("<I", data, data.rindex(name.encode()) - 4, 0xffffffff)
+
+        with tempfile.TemporaryDirectory() as temp:
+            odb = Path(temp) / "bad-offset.zip"
+            odb.write_bytes(data)
+            run = cli(IPC_PATH, odb, "--json")
+        self.assertEqual(run.returncode, 2, run.stderr)
+        self.assertNotIn("Traceback", run.stderr)
+        report = json.loads(run.stdout)
+        self.assertEqual(report["status"], "invalid")
+        self.assertTrue(report["error"])
 
     @unittest.skipIf(zipfile.lzma is None, "LZMA module is unavailable")
     def test_decompression_failure_keeps_input_error_contract(self):

@@ -22,29 +22,17 @@ jobs:
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: ${{ matrix.python }}
-      - run: python -m compileall -q slot_audit.py tests
-      - name: Unit tests (26)
+      - run: python -m compileall -q slot_audit.py netlist_audit.py tests
+      - name: Unit tests
         run: python -m unittest discover -s tests -v
-      - name: Example demo
+      - name: Example slot check
         run: python slot_audit.py examples/slot-demo-ipc.xml examples/slot-demo-odb.zip --json
+      - name: Example netlist check
+        run: python netlist_audit.py examples/slot-demo-odb.zip --json
       - name: Verify evidence hashes
         shell: bash
-        run: cd evidence/kicad-10.0.4-odb-missing-slots && sha256sum -c SHA256SUMS
-      - name: KiCad #24677 evidence (expect exit 1, 0, 0)
-        shell: bash
         run: |
-          python - <<'PY'
-          import subprocess, sys
-          base = "evidence/kicad-10.0.4-odb-missing-slots/"
-          expected = [("old", 1, 4, 0), ("fixed", 0, 4, 4), ("current", 0, 4, 4)]
-          import json
-          failed = False
-          for name, want, ipc, odb in expected:
-              p = subprocess.run([sys.executable, "slot_audit.py", base + name + ".xml", base + name + ".zip", "--json"],
-                                 capture_output=True, text=True)
-              d = json.loads(p.stdout)
-              ok = p.returncode == want and d["ipc_slots"] == ipc and d["odb_slots"] == odb
-              print(f"{name}: exit={p.returncode} (want {want}), ipc_slots={d['ipc_slots']}, odb_slots={d['odb_slots']} -> {'OK' if ok else 'FAIL'}")
-              failed |= not ok
-          sys.exit(1 if failed else 0)
-          PY
+          (cd evidence/kicad-10.0.4-odb-missing-slots && sha256sum -c SHA256SUMS)
+          (cd evidence/kicad-odb-netlist-aux-origin && sha256sum -c SHA256SUMS)
+      - name: Check slot and netlist exit codes and saved results
+        run: python tests/check_evidence.py
